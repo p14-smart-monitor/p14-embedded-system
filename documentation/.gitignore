@@ -1,0 +1,61 @@
+
+# P14 Smart Air and Noise Monitoring
+# Git Ignore Configuration
+
+# Sensitive Information
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+config.local.json
+secrets.py
+secrets.h
+arduino_secrets.h
+wifi_config.py
+api_keys.txt
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Arduino Build Files
+*.hex
+*.elf
+*.bin
+*.o
+*.a
+
+# Log Files
+*.log
+logs/
+
+# Visual Studio Code
+.vscode/
+
+# Other IDE Files
+.idea/
+
+# Windows System Files
+Thumbs.db
+desktop.ini
+
+# macOS System Files
+.DS_Store
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp

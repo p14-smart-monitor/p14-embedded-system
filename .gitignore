@@ -1,0 +1,38 @@
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+config.local.json
+secrets.py
+secrets.h
+arduino_secrets.h
+wifi_config.py
+api_keys.txt
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+build/
+dist/
+*.egg-info/
+# Arduino
+*.hex
+*.elf
+*.bin
+*.o
+*.a
+# Logs and editors
+*.log
+logs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.bak
+*.swp
